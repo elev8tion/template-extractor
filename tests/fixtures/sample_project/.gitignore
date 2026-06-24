@@ -1,0 +1,9 @@
+# .gitignore for sample_project
+*.pyc
+__pycache__/
+node_modules/
+dist/
+build/
+.env
+*.log
+secrets/

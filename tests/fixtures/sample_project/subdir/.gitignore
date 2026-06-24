@@ -1,0 +1,2 @@
+# Nested .gitignore: this subdir ignores *.txt
+*.txt

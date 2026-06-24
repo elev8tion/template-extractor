@@ -1,0 +1,25 @@
+# Application Configuration
+
+server:
+  host: 0.0.0.0
+  port: 8080
+
+database:
+  host: db.example.com
+  port: 5432
+  username: app_user
+  password: yaml_super_secret_password_42!
+  # This is a very important comment that must survive sanitization
+
+logging:
+  level: info
+  format: json
+
+tokens:
+  api_token: yaml-api-token-abcdef123456
+  # Another comment that should be preserved
+
+email:
+  from: noreply@sample-project.com
+  smtp_server: smtp.mailgun.org
+  smtp_password: yaml-smtp-password-7890
